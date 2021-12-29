@@ -23,7 +23,7 @@
 |code|int||required|
 |message|string||required|
 |result|object||required|
-|rooms|list||required|
+|result.rooms|list||required|
 
 #### Response Example
 ```json
