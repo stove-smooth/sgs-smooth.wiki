@@ -19,7 +19,11 @@
 ### HTTP 200
 |Property|Type|Description|mandatory|
 |---|---|---|---|
-||||
+|isSuccess|boolean|||
+|code|int|||
+|message|string|||
+|result|object|||
+|||||
 
 #### Response Example
 ```json
