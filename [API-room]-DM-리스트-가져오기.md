@@ -19,11 +19,11 @@
 ### HTTP 200
 |Property|Type|Description|mandatory|
 |---|---|---|---|
-|isSuccess|boolean|||
-|code|int|||
-|message|string|||
-|result|object|||
-|||||
+|isSuccess|boolean||required|
+|code|int||required|
+|message|string||required|
+|result|object||required|
+|rooms|list||required|
 
 #### Response Example
 ```json
