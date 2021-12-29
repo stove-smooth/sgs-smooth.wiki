@@ -19,11 +19,15 @@
 ### HTTP 200
 |Property|Type|Description|mandatory|
 |---|---|---|---|
-|isSuccess|boolean||required|
-|code|int||required|
-|message|string||required|
-|result|object||required|
-|result.rooms|list||required|
+|isSuccess|boolean|요청 성공 여부|required|
+|code|int|응답에 대한 코드|required|
+|message|string|응답에 대한 메세지|required|
+|result|object|결과값|required|
+|result.rooms|array|DM 리스트|required|
+|result.rooms[i].userId|integer|유저 ID|required|
+|result.rooms[i].profileImage|string|프로필 이미지|없을 경우 null|
+|result.rooms[i].nickname|string|닉네임|required|
+|result.rooms[i].state|string|접속 정보|required|
 
 #### Response Example
 ```json
