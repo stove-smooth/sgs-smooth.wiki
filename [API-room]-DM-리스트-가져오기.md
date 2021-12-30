@@ -45,7 +45,7 @@
             },
             {
                 "userId": "3219",
-                "profileImage": "www.discord.cloudfront.com/images/users/profile/3219/u18w8-ue8128-43wdq2.png",
+                "profileImage": null,
                 "nickname": "동희김",
                 "state": "offline"
             }
