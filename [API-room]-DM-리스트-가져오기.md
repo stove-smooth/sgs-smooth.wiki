@@ -25,7 +25,7 @@
 |result|object|결과값|required|
 |result.rooms|array|DM 리스트|required|
 |result.rooms[i].roomId|integer|채팅방 ID|required|
-|result.rooms[i].userId|integer|유저 ID|그룹 메세지의 경우 null|
+|result.rooms[i].accountId|integer|유저 ID|그룹 메세지의 경우 null|
 |result.rooms[i].profileImage|string|프로필 이미지|없을 경우 null|
 |result.rooms[i].nickname|string|닉네임|required|
 |result.rooms[i].count|integer|그룹 인원 수|required, 1:1의 경우 count는 2|
@@ -41,7 +41,7 @@
         "rooms": [
             {
                 "roomId": 925273436,
-                "userId": "23",
+                "accountId": "23",
                 "profileImage": "www.discord.cloudfront.com/images/users/profile/23/jf8ew3-u18w8-ue8128e.png",
                 "nickname": "김희동",
                 "count": 2,
@@ -49,7 +49,7 @@
             },
             {
                 "roomId": 273436321,
-                "userId": null,
+                "accountId": null,
                 "profileImage": null,
                 "nickname": "김희동, 박병찬",
                 "count": 3,
