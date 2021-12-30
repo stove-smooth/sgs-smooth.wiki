@@ -20,7 +20,7 @@
 |Property|Type|Description|mandatory|
 |---|---|---|---|
 |isSuccess|boolean|요청 성공 여부|required|
-|code|int|응답에 대한 코드|required|
+|code|integer|응답에 대한 코드|required|
 |message|string|응답에 대한 메세지|required|
 |result|object|결과값|required|
 |result.rooms|array|DM 리스트|required|
