@@ -27,7 +27,7 @@
 |result.rooms[i].roomId|integer|채팅방 ID|required|
 |result.rooms[i].accountId|integer|유저 ID|그룹 메세지의 경우 null|
 |result.rooms[i].profileImage|string|프로필 이미지|없을 경우 null|
-|result.rooms[i].nickname|string|닉네임|required|
+|result.rooms[i].name|String|채팅방 이름|required|
 |result.rooms[i].count|integer|그룹 인원 수|required, 1:1의 경우 count는 2|
 |result.rooms[i].state|string|접속 정보|그룹 메세지의 경우 null|
 
