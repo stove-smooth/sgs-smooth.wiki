@@ -31,7 +31,27 @@
 
 #### Response Example
 ```json
-
+{
+    "isSuccess": true,
+    "code": 1000,
+    "message": "성공",
+    "result": {
+        "rooms": [
+            {
+                "userId": "23",
+                "profileImage": "www.discord.cloudfront.com/images/users/profile/23/jf8ew3-u18w8-ue8128e.png",
+                "nickname": "김희동",
+                "state": "online"
+            },
+            {
+                "userId": "3219",
+                "profileImage": "www.discord.cloudfront.com/images/users/profile/3219/u18w8-ue8128-43wdq2.png",
+                "nickname": "동희김",
+                "state": "offline"
+            }
+        ]
+    }
+}
 ```
 
 ### HTTP 400
