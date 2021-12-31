@@ -102,9 +102,9 @@ TRUN은 미디어를 릴레이(전달)하는 데 사용됨(bandwidth cost 증가
 
 #### 미디어 서버 종류
 - [Kurento](https://doc-kurento.readthedocs.io/en/latest/user/intro.html)
-- [mediasoup](https://mediasoup.org/)`
+- [mediasoup](https://mediasoup.org/)
 - [Jitsi](https://jitsi.org/jitsi-videobridge/)
-- [Janvs WebRTC Server](https://janus.conf.meetecho.com/)
+- [Janus WebRTC Server](https://janus.conf.meetecho.com/)
 - [Ant Media](https://antmedia.io/)
 
 - cf.
