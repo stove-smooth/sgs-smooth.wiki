@@ -55,3 +55,4 @@ cf.
 ### 참고
 - [2019 video streaming latency report](https://www.wowza.com/blog/2019-video-streaming-latency-report)
 - [The Ultra-Low Latency video streaming roadmap: from WebRTC to CMAF](https://medium.com/exmachinagroup/the-ultra-low-latency-video-streaming-roadmap-from-webrtc-to-cmaf-5b0d8b4ceec2)
+- [SIP vs WebRTC](http://blog.kundansingh.com/2014/12/webrtc-vs-sipsdp.html)
