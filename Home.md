@@ -14,6 +14,7 @@
 ## [프로젝트](https://github.com/stove-smooth/sgs-smooth/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8)
 - 주제
 - 업무 분담
+- [API 리스트](https://github.com/stove-smooth/sgs-smooth/wiki/API-%EB%A6%AC%EC%8A%A4%ED%8A%B8)
 
 ## 관리/계획
 ### 협업
