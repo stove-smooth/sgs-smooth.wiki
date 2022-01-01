@@ -12,7 +12,7 @@
 - [팀 목표](https://github.com/stove-smooth/sgs-smooth/wiki/%EB%AA%A9%ED%91%9C#%ED%8C%80-%EB%AA%A9%ED%91%9C)
 
 ## [프로젝트](https://github.com/stove-smooth/sgs-smooth/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8)
-- 주제
+- [주제](https://github.com/stove-smooth/sgs-smooth/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8#%EC%A3%BC%EC%A0%9C)
 - [업무 분담](https://github.com/stove-smooth/sgs-smooth/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8#%EC%97%85%EB%AC%B4-%EB%B6%84%EB%8B%B4)
 - [API 리스트](https://github.com/stove-smooth/sgs-smooth/wiki/API-%EB%A6%AC%EC%8A%A4%ED%8A%B8)
 
