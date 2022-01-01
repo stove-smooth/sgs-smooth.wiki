@@ -22,6 +22,9 @@
 - [부분 아키텍처](https://github.com/stove-smooth/sgs-smooth/wiki/%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98#%EB%B6%80%EB%B6%84-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98)
 
 ## 관리/계획
+
+### 갈등 관리
+
 ### 협업
 
 ### 고민
