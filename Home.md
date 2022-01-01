@@ -23,7 +23,7 @@
 
 ## 관리/계획
 
-### [갈등 관리] (https://github.com/stove-smooth/sgs-smooth/wiki/%EA%B0%88%EB%93%B1-%EA%B4%80%EB%A6%AC)
+### [갈등 관리](https://github.com/stove-smooth/sgs-smooth/wiki/%EA%B0%88%EB%93%B1-%EA%B4%80%EB%A6%AC)
 
 ### 협업
 
