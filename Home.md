@@ -9,7 +9,7 @@
 
 ## [목표](https://github.com/stove-smooth/sgs-smooth/wiki/%EB%AA%A9%ED%91%9C)
 - [개인 목표](https://github.com/stove-smooth/sgs-smooth/wiki/%EB%AA%A9%ED%91%9C#%EA%B0%9C%EC%9D%B8-%EB%AA%A9%ED%91%9C)
-- 팀 목표
+- [팀 목표](https://github.com/stove-smooth/sgs-smooth/wiki/%EB%AA%A9%ED%91%9C#%ED%8C%80-%EB%AA%A9%ED%91%9C)
 
 ## [프로젝트](https://github.com/stove-smooth/sgs-smooth/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8)
 - 주제
