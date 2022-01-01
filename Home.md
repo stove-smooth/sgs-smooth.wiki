@@ -7,17 +7,17 @@
 - 관리/계획
 
 
-## [목표](https://github.com/stove-smooth/sgs-smooth/wiki/%EB%AA%A9%ED%91%9C)
+## 목표
 - [개인 목표](https://github.com/stove-smooth/sgs-smooth/wiki/%EB%AA%A9%ED%91%9C#%EA%B0%9C%EC%9D%B8-%EB%AA%A9%ED%91%9C)
 - [팀 목표](https://github.com/stove-smooth/sgs-smooth/wiki/%EB%AA%A9%ED%91%9C#%ED%8C%80-%EB%AA%A9%ED%91%9C)
 
-## [프로젝트](https://github.com/stove-smooth/sgs-smooth/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8)
+## 프로젝트
 - [주제](https://github.com/stove-smooth/sgs-smooth/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8#%EC%A3%BC%EC%A0%9C)
 - [핵심 기능](https://github.com/stove-smooth/sgs-smooth/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8#%ED%95%B5%EC%8B%AC-%EA%B8%B0%EB%8A%A5)
 - [업무 분담](https://github.com/stove-smooth/sgs-smooth/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8#%EC%97%85%EB%AC%B4-%EB%B6%84%EB%8B%B4)
 - [API 리스트](https://github.com/stove-smooth/sgs-smooth/wiki/API-%EB%A6%AC%EC%8A%A4%ED%8A%B8)
 
-## [아키텍처](https://github.com/stove-smooth/sgs-smooth/wiki/%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98)
+## 아키텍처
 - [전체 아키텍처](https://github.com/stove-smooth/sgs-smooth/wiki/%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98#%EC%A0%84%EC%B2%B4-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98)
 - [부분 아키텍처](https://github.com/stove-smooth/sgs-smooth/wiki/%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98#%EB%B6%80%EB%B6%84-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98)
 
