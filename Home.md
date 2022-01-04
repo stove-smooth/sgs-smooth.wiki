@@ -12,8 +12,9 @@
 - [팀 목표](https://github.com/stove-smooth/sgs-smooth/wiki/%EB%AA%A9%ED%91%9C#%ED%8C%80-%EB%AA%A9%ED%91%9C)
 
 ## 프로젝트
-- [주제](https://github.com/stove-smooth/sgs-smooth/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8#%EC%A3%BC%EC%A0%9C)
-- [핵심 기능](https://github.com/stove-smooth/sgs-smooth/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8#%ED%95%B5%EC%8B%AC-%EA%B8%B0%EB%8A%A5)
+### 주제
+- [디스코드](https://github.com/stove-smooth/sgs-smooth/wiki/What-is-Dicsord%3F)란?
+- [선택 배경]
 - [업무 분담](https://github.com/stove-smooth/sgs-smooth/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8#%EC%97%85%EB%AC%B4-%EB%B6%84%EB%8B%B4)
 - [API 리스트](https://github.com/stove-smooth/sgs-smooth/wiki/API-%EB%A6%AC%EC%8A%A4%ED%8A%B8)
 - [개발 일정](https://github.com/stove-smooth/sgs-smooth/wiki/%EA%B0%9C%EB%B0%9C-%EC%9D%BC%EC%A0%95)
