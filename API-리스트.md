@@ -1,3 +1,6 @@
+## 명세서
+https://docs.google.com/spreadsheets/d/18WX7FFr0rUViq53CRS4YXWXEM1iG7ICLwwKbpMZxiJ0/edit?usp=sharing
+
 ## Auth
 - Error code : `2000~2999`
 - 
