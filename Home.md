@@ -16,6 +16,7 @@
 - [핵심 기능](https://github.com/stove-smooth/sgs-smooth/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8#%ED%95%B5%EC%8B%AC-%EA%B8%B0%EB%8A%A5)
 - [업무 분담](https://github.com/stove-smooth/sgs-smooth/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8#%EC%97%85%EB%AC%B4-%EB%B6%84%EB%8B%B4)
 - [API 리스트](https://github.com/stove-smooth/sgs-smooth/wiki/API-%EB%A6%AC%EC%8A%A4%ED%8A%B8)
+- [개발 일정](https://github.com/stove-smooth/sgs-smooth/wiki/%EA%B0%9C%EB%B0%9C-%EC%9D%BC%EC%A0%95)
 
 ## 아키텍처
 - [전체 아키텍처](https://github.com/stove-smooth/sgs-smooth/wiki/%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98#%EC%A0%84%EC%B2%B4-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98)
