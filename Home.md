@@ -27,7 +27,7 @@
 
 ### [갈등 관리](https://github.com/stove-smooth/sgs-smooth/wiki/%EA%B0%88%EB%93%B1-%EA%B4%80%EB%A6%AC)
 
-### [협업](https://github.com/stove-smooth/sgs-smooth/wiki/%ED%98%91%EC%97%85)
+### [워크 플로우](https://github.com/stove-smooth/sgs-smooth/wiki/%EC%9B%8C%ED%81%AC-%ED%94%8C%EB%A1%9C%EC%9A%B0)
 
 ### [위험 요인](https://github.com/stove-smooth/sgs-smooth/wiki/%EC%9C%84%ED%97%98-%EC%9A%94%EC%9D%B8-(Risk))
 
