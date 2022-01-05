@@ -16,10 +16,11 @@
 2. [Project](#프로젝트)
     - [주제 선정 동기](#주제-선정-동기)
     - [프로젝트 기대점](#프로젝트를-통해-얻을-수-있는-것)
-3. [Plan](#프로젝트-상세)
+3. [Management](#프로젝트-관리)
     - [관리 요소](#프로젝트-Plan)
-4. [경험](https://github.com/stove-smooth/sgs-smooth/wiki#project-logging)
+4. [plan]
 
+5. [경험](https://github.com/stove-smooth/sgs-smooth/wiki#project-logging)
 ----
 
 
@@ -148,13 +149,14 @@
   - 포그라운드 : 여러 서버(디스코드의 server, 확장된 Room 개념)에서의 실시간 메시징 이벤트 처리 
   - 네트워크 환경 : reconnection에 따른 socket 상태 처리
 
+## 프로젝트 관리
+- [워크 플로우](https://github.com/stove-smooth/sgs-smooth/wiki/%EC%9B%8C%ED%81%AC-%ED%94%8C%EB%A1%9C%EC%9A%B0)
+- [갈등 관리](https://github.com/stove-smooth/sgs-smooth/wiki/%EA%B0%88%EB%93%B1-%EA%B4%80%EB%A6%AC)
 
 ## 프로젝트 Plan
 
 - [업무 분담](https://github.com/stove-smooth/sgs-smooth/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8#%EC%97%85%EB%AC%B4-%EB%B6%84%EB%8B%B4)
 - [개발 일정](https://docs.google.com/spreadsheets/d/1qV8caKQZ2gukgxF7U9gEa6T9Rmed_PHqpuSNK2j3d8Y/edit?usp=sharing)
-- [API 리스트](https://github.com/stove-smooth/sgs-smooth/wiki/API-%EB%A6%AC%EC%8A%A4%ED%8A%B8)
-- [갈등 관리](https://github.com/stove-smooth/sgs-smooth/wiki/%EA%B0%88%EB%93%B1-%EA%B4%80%EB%A6%AC)
-- [워크 플로우](https://github.com/stove-smooth/sgs-smooth/wiki/%EC%9B%8C%ED%81%AC-%ED%94%8C%EB%A1%9C%EC%9A%B0)
+    - [API 리스트](https://github.com/stove-smooth/sgs-smooth/wiki/API-%EB%A6%AC%EC%8A%A4%ED%8A%B8)
 
 
