@@ -7,7 +7,7 @@
  - 팀 목표
  - 개인 목표
 2. [프로젝트](#프로젝트)
-- 선택 배경
+- [선택 배경](#선택-배경)
 - 업무분담
 
 ----
@@ -72,27 +72,28 @@
 |비동기 및 이벤트 프로그래밍에 대한 관심은 있으나, 반응형 프로그래밍으로 개발해보지 않았다. |RxSwift를 이해하고, 상황에 맞는 비동기 코드를 작성하겠습니다.|
 
 
+***
+<br><br>
 
 ## [프로젝트](https://github.com/stove-smooth/sgs-smooth/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8)
-> 프로젝트 주제에 대해서 들어가기 전에, [디스코드](https://github.com/stove-smooth/sgs-smooth/wiki/What-is-Dicsord%3F) 서비스에 대해서 잠깐 읽어주세요.
+### 주제 : Discord Clone
+<img src="https://cdn1.epicgames.com/salesEvent/salesEvent/egs-discord-discord-s1-2560x1440-51474ee7abe3_2560x1440-e14a2b58e93768f0abc47dbf62a4ee86" width=30%>
+<br><br>
 
-- [선택 배경](https://github.com/stove-smooth/sgs-smooth/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8#%EC%84%A0%ED%83%9D-%EB%B0%B0%EA%B2%BD)
-# 주제 : Discord
-- [What is Discord](https://github.com/stove-smooth/sgs-smooth/wiki/What-is-Dicsord%3F)
+> 본 문서를 시작하기 전에, [Discord](https://github.com/stove-smooth/sgs-smooth/wiki/What-is-Dicsord%3F) 서비스에 대해서 잠깐 읽어주세요.
 
-<imag>(https://cdn1.epicgames.com/salesEvent/salesEvent/egs-discord-discord-s1-2560x1440-51474ee7abe3_2560x1440-e14a2b58e93768f0abc47dbf62a4ee86)
-
-# 선택 배경
-## 대용량 서비스 설계
+<br><br>
+### 선택 배경
+**1. 대용량 서비스 설계**
 - 대용량 서비스 설계 및 구현을 경험하기 위해 다수의 사용자, 다양한 서비스들의 연관 관계 속에서 안정적으로 서비스되고 있는 애플리케이션들을 고려했다.
 - 대용량 서비스 설계 과정에서 벤치마킹 대상으로 삼을 수 있다.
 
-## 커뮤니티 단위의 메신저 구조 설계
+**2. 커뮤니티 단위의 메신저 구조 설계**
 - 디스코드의 서버처럼 커뮤니티 단위로 사용자가 자유롭게 의사소통하는 환경의 개발을 경험하고 싶다.
 - 특히 서버의 채널처럼 사용자가 자유롭게 커스터마이징하여 만들어가는 공간을 개발하며 사용자 친화적인 웹사이트 개발 경험을 갖고 싶다.
 - 디스코드는 `커뮤니티`-`카테고리`-`채널`-`스레드`와 같은 계층적 구조를 바탕으로 커뮤니티 내 권한, 알림, 멤버 등을 자유롭게 설정할 수 있고 또한 각 채널마다 구성을 달리 할 수 있다.
 
-## 실시간 채팅, 실시간 음성, 화상 채팅
+**3. 실시간 채팅, 실시간 음성, 화상 채팅**
 - 단순히 텍스트 메세지를 전달하는 메신저가 아닌 다양한 수단을 통해 의사소통을 진행하는 서비스를 설계하고 개발하면서 제공 서비스에 따른 다양한 서버 아키텍처 설계에 대한 경험과 다양한 의사소통 방법을 매끄럽게 화면에 표현하는 경험을 갖고 싶다.
 - 애플리케이션의 생명주기에 따른 소켓 통신의 이벤트 처리를 경험할 수 있다.
   - 백그라운드 : 실시간 미팅(화면공유, 음성 등) 시
