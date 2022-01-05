@@ -17,8 +17,8 @@
     - [주제 선정 동기](#주제-선정-동기)
     - [프로젝트 기대점](#프로젝트를-통해-얻을-수-있는-것)
 3. [Management](#프로젝트-관리)
-    - [관리 요소](#프로젝트-Plan)
-4. [plan]
+    - 관리 요소
+4. [Plan](#프로젝트-계획)
 
 5. [경험](https://github.com/stove-smooth/sgs-smooth/wiki#project-logging)
 ----
@@ -116,13 +116,10 @@
 ```
 1. 조원 모두 다 평소에도 자주 사용하는 서비스로 애착이 깊으며, 이해도가 높다.
 
-
 2. 채팅 서버, 시그널링 서버, 미디어 서버, presense 서버, 알림 서버 등 MSA 관점에서 확장 시킬 수 있는 프로젝트로 적합하다.
-
 
 3. 음성, 영상 채팅의 주제에서 고려해야 할 기능들은 작동 원리를 제대로 파악하는 것이 중요하므로
 기술 스택의 이해부터 시작하는 목표와 적합하다.
-
 
 4. 디스코드 커뮤니티 구조는 카테고리부터 각각의 채널, 스레드까지 복잡한 구조를 가지고 있다. 전체적인 흐름을 이해하고
 클린 코드로 리팩토링 하기에 아주 적합한 주제이다.
@@ -148,13 +145,13 @@
   - 백그라운드 : 실시간 미팅(화면공유, 음성 등) 시
   - 포그라운드 : 여러 서버(디스코드의 server, 확장된 Room 개념)에서의 실시간 메시징 이벤트 처리 
   - 네트워크 환경 : reconnection에 따른 socket 상태 처리
-
+<br><br>
 ## 프로젝트 관리
 - [워크 플로우](https://github.com/stove-smooth/sgs-smooth/wiki/%EC%9B%8C%ED%81%AC-%ED%94%8C%EB%A1%9C%EC%9A%B0)
 - [갈등 관리](https://github.com/stove-smooth/sgs-smooth/wiki/%EA%B0%88%EB%93%B1-%EA%B4%80%EB%A6%AC)
 
-## 프로젝트 Plan
-
+<br><br>
+## 프로젝트 계획
 - [업무 분담](https://github.com/stove-smooth/sgs-smooth/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8#%EC%97%85%EB%AC%B4-%EB%B6%84%EB%8B%B4)
 - [개발 일정](https://docs.google.com/spreadsheets/d/1qV8caKQZ2gukgxF7U9gEa6T9Rmed_PHqpuSNK2j3d8Y/edit?usp=sharing)
     - [API 리스트](https://github.com/stove-smooth/sgs-smooth/wiki/API-%EB%A6%AC%EC%8A%A4%ED%8A%B8)
