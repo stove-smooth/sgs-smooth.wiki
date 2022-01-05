@@ -9,6 +9,8 @@
 2. [프로젝트](#프로젝트)
     - [주제 선정 동기](#주제-선정-동기)
     - [프로젝트 기대점](#서비스-선택에-따른-얻을-수-있는-경험)
+    - [관리 요소](#관리-요소)
+3. [프로젝트 상세](#프로젝트-상세)
 
 ----
 <br><br>
@@ -114,13 +116,21 @@
   - 포그라운드 : 여러 서버(디스코드의 server, 확장된 Room 개념)에서의 실시간 메시징 이벤트 처리 
   - 네트워크 환경 : reconnection에 따른 socket 상태 처리
 
+### 관리 요소
+**1. 소통**
+- 다양한 플랫폼(Web, iOS)을 지원하는 만큼, 소통(커뮤니케이션)이 원활하게 이뤄져야 한다고 생각하였습니다.
+- 프로젝트 소통 중 발생하는 갈등, 또는 커뮤니케이션 미스로 인해 발생한 모든 것들을 기록합니다. : [갈등 History](https://github.com/stove-smooth/sgs-smooth/wiki/%EA%B0%88%EB%93%B1-%EA%B4%80%EB%A6%AC)
+
+**2. 워크 플로우**
+- 각 포지션별 상세 업무 내역에 대한 이해를 높이기 위해 다음와 같은 팀 워크플로우를 도입하였습니다. : [워크 플로우](https://github.com/stove-smooth/sgs-smooth/wiki/%EC%9B%8C%ED%81%AC-%ED%94%8C%EB%A1%9C%EC%9A%B0)
+- 각자의 목표와 팀 목표가 원활하게 잘 운용되고 있는지 확인하기 위함입니다.
+
+3. [위험 요인](https://github.com/stove-smooth/sgs-smooth/wiki/%EC%9C%84%ED%97%98-%EC%9A%94%EC%9D%B8-(Risk))
+
 ### [업무 분담](https://github.com/stove-smooth/sgs-smooth/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8#%EC%97%85%EB%AC%B4-%EB%B6%84%EB%8B%B4)
 
-## 관리/계획
+## 프로젝트 상세
+- [개발 일정](https://docs.google.com/spreadsheets/d/1qV8caKQZ2gukgxF7U9gEa6T9Rmed_PHqpuSNK2j3d8Y/edit?usp=sharing)
+- [API 리스트](https://github.com/stove-smooth/sgs-smooth/wiki/API-%EB%A6%AC%EC%8A%A4%ED%8A%B8)
 
-### [갈등 관리](https://github.com/stove-smooth/sgs-smooth/wiki/%EA%B0%88%EB%93%B1-%EA%B4%80%EB%A6%AC)
-
-### [워크 플로우](https://github.com/stove-smooth/sgs-smooth/wiki/%EC%9B%8C%ED%81%AC-%ED%94%8C%EB%A1%9C%EC%9A%B0)
-
-### [위험 요인](https://github.com/stove-smooth/sgs-smooth/wiki/%EC%9C%84%ED%97%98-%EC%9A%94%EC%9D%B8-(Risk))
 
