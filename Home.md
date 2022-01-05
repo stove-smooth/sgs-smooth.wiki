@@ -77,14 +77,35 @@
 > 프로젝트 주제에 대해서 들어가기 전에, [디스코드](https://github.com/stove-smooth/sgs-smooth/wiki/What-is-Dicsord%3F) 서비스에 대해서 잠깐 읽어주세요.
 
 - [선택 배경](https://github.com/stove-smooth/sgs-smooth/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8#%EC%84%A0%ED%83%9D-%EB%B0%B0%EA%B2%BD)
+# 주제 : Discord
+- [What is Discord](https://github.com/stove-smooth/sgs-smooth/wiki/What-is-Dicsord%3F)
+
+<imag>(https://cdn1.epicgames.com/salesEvent/salesEvent/egs-discord-discord-s1-2560x1440-51474ee7abe3_2560x1440-e14a2b58e93768f0abc47dbf62a4ee86)
+
+# 선택 배경
+## 대용량 서비스 설계
+- 대용량 서비스 설계 및 구현을 경험하기 위해 다수의 사용자, 다양한 서비스들의 연관 관계 속에서 안정적으로 서비스되고 있는 애플리케이션들을 고려했다.
+- 대용량 서비스 설계 과정에서 벤치마킹 대상으로 삼을 수 있다.
+
+## 커뮤니티 단위의 메신저 구조 설계
+- 디스코드의 서버처럼 커뮤니티 단위로 사용자가 자유롭게 의사소통하는 환경의 개발을 경험하고 싶다.
+- 특히 서버의 채널처럼 사용자가 자유롭게 커스터마이징하여 만들어가는 공간을 개발하며 사용자 친화적인 웹사이트 개발 경험을 갖고 싶다.
+- 디스코드는 `커뮤니티`-`카테고리`-`채널`-`스레드`와 같은 계층적 구조를 바탕으로 커뮤니티 내 권한, 알림, 멤버 등을 자유롭게 설정할 수 있고 또한 각 채널마다 구성을 달리 할 수 있다.
+
+## 실시간 채팅, 실시간 음성, 화상 채팅
+- 단순히 텍스트 메세지를 전달하는 메신저가 아닌 다양한 수단을 통해 의사소통을 진행하는 서비스를 설계하고 개발하면서 제공 서비스에 따른 다양한 서버 아키텍처 설계에 대한 경험과 다양한 의사소통 방법을 매끄럽게 화면에 표현하는 경험을 갖고 싶다.
+- 애플리케이션의 생명주기에 따른 소켓 통신의 이벤트 처리를 경험할 수 있다.
+  - 백그라운드 : 실시간 미팅(화면공유, 음성 등) 시
+  - 포그라운드 : 여러 서버(디스코드의 server, 확장된 Room 개념)에서의 실시간 메시징 이벤트 처리 
+  - 네트워크 환경 : reconnection에 따른 socket 상태 처리
+
+<br>
+
+> ### 따라서 이번 프로젝트에서 팀의 목표와 각 개개인의 목표를 성취하기 위해 Discord를 선택하게 되었다.
+
 - [업무 분담](https://github.com/stove-smooth/sgs-smooth/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8#%EC%97%85%EB%AC%B4-%EB%B6%84%EB%8B%B4)
 - [API 리스트](https://github.com/stove-smooth/sgs-smooth/wiki/API-%EB%A6%AC%EC%8A%A4%ED%8A%B8)
 - [개발 일정](https://docs.google.com/spreadsheets/d/1qV8caKQZ2gukgxF7U9gEa6T9Rmed_PHqpuSNK2j3d8Y/edit?usp=sharing)
-
-## 아키텍처
-- [전체 아키텍처](https://github.com/stove-smooth/sgs-smooth/wiki/%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98#%EC%A0%84%EC%B2%B4-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98)
-- [채팅 아키텍처](https://github.com/stove-smooth/sgs-smooth/wiki/%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98#%EC%B1%84%ED%8C%85-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98)
-- [시그널링 아키텍처](https://github.com/stove-smooth/sgs-smooth/wiki/%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98#%EC%8B%9C%EA%B7%B8%EB%84%90%EB%A7%81-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98)
 
 ## 관리/계획
 
