@@ -15,7 +15,7 @@
     - 팀 목표
 2. [Project](#프로젝트)
     - [주제 선정 동기](#주제-선정-동기)
-    - [프로젝트 기대점](#서비스-선택에-따른-얻을-수-있는-경험)
+    - [프로젝트 기대점](https://github.com/stove-smooth/sgs-smooth/wiki#%EA%B2%BD%ED%97%98%EC%9D%84-%ED%86%B5%ED%95%B4-%EC%96%BB%EC%9D%84-%EC%88%98-%EC%9E%88%EB%8A%94-%EA%B2%83)
 3. [Plan](#프로젝트-상세)
     - [관리 요소](#프로젝트-Plan)
 4. [경험](https://github.com/stove-smooth/sgs-smooth/wiki#project-logging)
