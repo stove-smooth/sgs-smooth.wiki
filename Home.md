@@ -1,4 +1,11 @@
-> 이 문서를 들어가기 전에 [PMP documnent란?](https://github.com/stove-smooth/sgs-smooth/wiki/PMP-%EB%AC%B8%EC%84%9C-%EC%9E%91%EC%84%B1%EC%97%90-%EB%93%A4%EC%96%B4%EA%B0%80%EA%B8%B0-%EC%A0%84%EC%97%90) 읽어주시길 바랍니다. <br> 본 문서는 위와 같은 내용으로 작성되었습니다.
+> 이 문서를 들어가기 전에 [PMP 란?](https://github.com/stove-smooth/sgs-smooth/wiki/PMP-%EB%AC%B8%EC%84%9C-%EC%9E%91%EC%84%B1%EC%97%90-%EB%93%A4%EC%96%B4%EA%B0%80%EA%B8%B0-%EC%A0%84%EC%97%90) 읽어주시길 바랍니다. <br> 본 문서는 위와 같은 내용으로 작성되었습니다.
+
+```
+이 문서에 대하여
+1. 본 문서는 Smooth 팀을 관리 하기 위한 PMP 문서입니다.
+2. 수집한 데이터들은 크게, 계획(Plan)과 경험으로 이뤄져 있으며, 계획(Plan)에 따른 관리 대상 및 계획 점검의 방법은 수시로 Update 됩니다.
+3. 경험의 경우 Wiki의 Footer(e.x. Project Logging)로 관리하며, 프로젝트를 진행하면서 직면한 모든 상황에 대한 기술입니다.
+```
 
 ## Team Smooth 
 
