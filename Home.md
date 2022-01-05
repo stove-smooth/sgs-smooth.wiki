@@ -18,6 +18,7 @@
     - [프로젝트 기대점](#서비스-선택에-따른-얻을-수-있는-경험)
 3. [Plan](#프로젝트-상세)
     - [관리 요소](#프로젝트-Plan)
+4. [경험](https://github.com/stove-smooth/sgs-smooth/wiki#project-logging)
 
 ----
 
