@@ -125,8 +125,6 @@
 - 각 포지션별 상세 업무 내역에 대한 이해를 높이기 위해 다음와 같은 팀 워크플로우를 도입하였습니다. : [워크 플로우](https://github.com/stove-smooth/sgs-smooth/wiki/%EC%9B%8C%ED%81%AC-%ED%94%8C%EB%A1%9C%EC%9A%B0)
 - 각자의 목표와 팀 목표가 원활하게 잘 운용되고 있는지 확인하기 위함입니다.
 
-3. [위험 요인](https://github.com/stove-smooth/sgs-smooth/wiki/%EC%9C%84%ED%97%98-%EC%9A%94%EC%9D%B8-(Risk))
-
 ### [업무 분담](https://github.com/stove-smooth/sgs-smooth/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8#%EC%97%85%EB%AC%B4-%EB%B6%84%EB%8B%B4)
 
 ## 프로젝트 상세
