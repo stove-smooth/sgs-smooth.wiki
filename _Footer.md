@@ -9,5 +9,3 @@
 
 ### Risk Logging
 - [위험 요인](https://github.com/stove-smooth/sgs-smooth/wiki/%EC%9C%84%ED%97%98-%EC%9A%94%EC%9D%B8-(Risk))
-
-[erd](https://user-images.githubusercontent.com/66015002/148214096-e7483bc0-e0ab-4dfe-84e8-5d0b09ae48d7.png)
