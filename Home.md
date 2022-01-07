@@ -342,6 +342,7 @@
 
 
 #### 4-1. 인적 위험 관리
+- [김민지-Risk 요소](https://github.com/stove-smooth/sgs-smooth/wiki/%EC%9C%84%ED%97%98-%EC%9A%94%EC%9D%B8-(Risk))
 - list-up 하는 중...
 
 #### 4-2. 프로젝트 위험 관리
@@ -351,14 +352,14 @@
 <br><br>
 ***
 
+
 ### 2. 일정
 - [일정](https://docs.google.com/spreadsheets/d/1qV8caKQZ2gukgxF7U9gEa6T9Rmed_PHqpuSNK2j3d8Y/edit?usp=sharing)
 
 ### 3. 커뮤니케이션
    - [워크플로우](https://github.com/stove-smooth/sgs-smooth/wiki/%EC%9B%8C%ED%81%AC-%ED%94%8C%EB%A1%9C%EC%9A%B0)
    - [갈등 관리](https://github.com/stove-smooth/sgs-smooth/wiki/%EA%B0%88%EB%93%B1-%EA%B4%80%EB%A6%AC)
-### 4. [위험](https://github.com/stove-smooth/sgs-smooth/wiki/%EC%9C%84%ED%97%98-%EC%9A%94%EC%9D%B8-(Risk))
-### 5. [프로젝트 품질](https://github.com/stove-smooth/sgs-smooth/wiki#project-logging)
+### 3. [프로젝트 품질](https://github.com/stove-smooth/sgs-smooth/wiki#project-logging)
 
 
     
