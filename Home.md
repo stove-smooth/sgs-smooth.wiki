@@ -16,7 +16,7 @@
 2. [프로젝트](#프로젝트)
     - [주제 선정 동기](#주제-선정-동기)
     - [프로젝트 기대점](#프로젝트를-통해-얻을-수-있는-것)
-3. [프로젝트 관리&계획](#프로젝트-관리&계획)
+3. [프로젝트 관리&계획](https://github.com/stove-smooth/sgs-smooth/wiki#%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B4%80%EB%A6%AC%EA%B3%84%ED%9A%8D)
     - 관리 요소
 
 4. [경험](https://github.com/stove-smooth/sgs-smooth/wiki#project-logging)
