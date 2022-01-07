@@ -14,8 +14,6 @@
     - [위험](https://github.com/stove-smooth/sgs-smooth/wiki/%EC%9C%84%ED%97%98-%EC%9A%94%EC%9D%B8-(Risk))
     - [프로젝트 품질](https://github.com/stove-smooth/sgs-smooth/wiki#project-logging)
 
-4. [경험](https://github.com/stove-smooth/sgs-smooth/wiki#project-logging)
-
 
 ### Appendix
 - [API](https://github.com/stove-smooth/sgs-smooth/wiki/API-%EB%A6%AC%EC%8A%A4%ED%8A%B8)
