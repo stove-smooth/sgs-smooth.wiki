@@ -209,19 +209,19 @@
 - 목표 : `MSA 구조를 이해하고 설계하기!`
 (`msa 구조의 데이터 동기화 문제를 kafka message queue를 이용하여 해결`)
 
->API Gateway 서버
+>**API Gateway 서버**
 - server routing
 - token validation filter 처리
 
->채팅 서버
+>**채팅 서버**
 - websocket를 통해 통신을 처리하며 kafka를 이용하여 비동기 작업을 통해 메세지를 처리한다
 - 카프카의 구조를 파악하고 여러 클러스터를 관리하며 성능 개선을 이룬다.
 
->인증 서버
+>**인증 서버**
 - jwt token 방식 인증 구현
 - access token 인증, refresh token + redis 캐시 저장
 
->알림 서버
+>**알림 서버**
 - 채팅 아키텍처의 흐름에 맞는 알림 서버 구현
 - kafka message queue를 이용한 비동기 처리.
 - fcm 연동
@@ -229,11 +229,11 @@
 ### 김희동(Backend)
 - 목표 : `서버 아키텍처에 대한 이해와 함께 성능 개선을 경험하자!`
 
->시그널링 서버, 미디어 서버 개발
+>**시그널링 서버, 미디어 서버 개발**
 - 시그널링 서버와 미디어 서버 개발을 통해 미디어 스트림 전송과 관련한 <b>아키텍처 설계 및 개발 경험</b>을 한다.
 - 사용자의 수에 따른 연결 관리와 미디어 스트림의 분배 방법을 달리하면서 <b>동일한 기능에 대한 성능 개선</b>을 한다.
 
->커뮤니티 서버, 채팅 룸 서버 개발
+>**커뮤니티 서버, 채팅 룸 서버 개발**
 - <b>커뮤니티 단위의 메신저 구조와 사용자의 커스터마이징에 대응할 수 있는 효과적인 도메인 설계를 한다.</b>
 - 타 마이크로 서비스(유저 서비스, 상태관리 서버, etc.) 간의 연동을 통해 <b>MSA에 대한 이해와 개발</b>을 한다.
 
@@ -246,34 +246,35 @@
 
 >**UI/UX 설계**
 - [Figma](https://www.figma.com/file/YUbHYkQpNtoyjYbA1sJwBt/smooth?node-id=3%3A33906) 이용해서 기존 디스코드 웹 UI를 아카이빙한다.
->Websocket 연동
+>**Websocket 연동**
 - Websocket을 통해 실시간 채팅을 연결한다.
->WebRTC 연동
+>**WebRTC 연동**
 - websocket과 함께 연결하여 음성/영상 통화 기능의 개발한다.
->사용자가 커스터마이징하는 서비스
+>**사용자가 커스터마이징하는 서비스**
 - 사용자가 서버를 생성하고 채널을 취향에 맞게 커스터마이징하는 디스코드를 구현하며 사용자 친화적인 웹을 개발한다.
+
 ### 김두리(iOS)
 - 목표 : `유지 보수하기 쉬운 코드를 작성하기!`
 
->UI/UX 설계
+>**UI/UX 설계**
 
 -  [Figma](https://www.figma.com/file/YUbHYkQpNtoyjYbA1sJwBt/smooth?node-id=3%3A33906) 이용해서 기존 디스코드 앱 UI 아카이빙
 -  자주 사용하는 색상 및 아이콘 등 asset 정의 
    -  기존 UIKit을 extension 하여 custom
 
->채팅 구현
+>**채팅 구현**
 
 - [StompClient](https://github.com/WrathChaos/StompClientLib) 로 채팅 메시징 처리
 - 통신 환경에 대한 적절한 UseCase를 선별하여 ViewModel 설계
 
->Web RTC 연동
+>**Web RTC 연동**
 
 - WebRTC client side 구현
   - [Starscream](https://github.com/daltoniam/Starscream) 라이브러리 사용 (단순 websocket 통신 연결)
     - URLSession의 경우 iOS 13이후에서부터 웹소켓 통신 지원 + 안정성의 문제 
 - WebRTC 화면 publishing
 
->FCM 연동
+>**FCM 연동**
 
 - Appdelegate 단에서 메시지 수신
 - 수신된 메시지별 server/channel 알림 
