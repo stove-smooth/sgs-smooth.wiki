@@ -279,7 +279,7 @@
 - Appdelegate 단에서 메시지 수신
 - 수신된 메시지별 server/channel 알림 
 
-### 2. 프로젝트 목표, 업무 분담 관리
+### 2. 프로젝트 목표, 업무 분담 관리 계획
 
 - 프로젝트 정기 회의를 통해 업무 분담을 바탕으로 한 각자의 1주일 간의 계획을 공유한다.
 - 정기 회의에서 결정된 업무 내용을 바탕으로 한 계획을 Github Issue에 작성한다.
@@ -301,13 +301,13 @@
 
 ### 3. 프로젝트 협업, 일정 관리
 
-# 협업 
-## 소스 코드 버전 관리
-- Github를 통해 프로젝트 소스코드를 관리한다.
-- 각 인원 별로 branch를 다르게 구성하여 develop branch로 push한다.
-- develop branch에서 main branch로는 조장이 확인하여 push한다.
+#### 3-1. 협업 
+- 소스 코드 버전 관리
+   - Github를 통해 프로젝트 소스코드를 관리한다.
+   - 각 인원 별로 branch를 다르게 구성하여 develop branch로 push한다.
+   - develop branch에서 main branch로는 조장이 확인하여 push한다.
 
-## 일정 관리, 협업 툴
+#### 3-2. 일정 관리
 - [프로젝트 일정 관리 문서](https://docs.google.com/spreadsheets/d/1qV8caKQZ2gukgxF7U9gEa6T9Rmed_PHqpuSNK2j3d8Y/edit#gid=0)
 - Discord + Github Webhook
 - Google SpreadSheets
