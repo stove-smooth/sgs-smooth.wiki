@@ -11,21 +11,19 @@
 
 ### 목차
 1. [개발 목표](#개발-목표)
-    - [개인 목표](https://github.com/stove-smooth/sgs-smooth/wiki#1-%EA%B0%9C%EC%9D%B8-%EB%AA%A9%ED%91%9C)
-    - [팀 목표](https://github.com/stove-smooth/sgs-smooth/wiki#2-%ED%8C%80-%EB%AA%A9%ED%91%9C)
+    - [개인 목표](#1-개인-목표)
+    - [팀 목표](#2-팀-목표)
 2. [프로젝트](#프로젝트)
     - [주제 선정 동기](#주제-선정-동기)
     - [프로젝트 기대점](#프로젝트를-통해-얻을-수-있는-것)
-3. [프로젝트 관리&계획](https://github.com/stove-smooth/sgs-smooth/wiki#%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B4%80%EB%A6%AC%EA%B3%84%ED%9A%8D)
-    - [목표](https://github.com/stove-smooth/sgs-smooth/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8#%EC%97%85%EB%AC%B4-%EB%B6%84%EB%8B%B4)
-    - [일정](https://docs.google.com/spreadsheets/d/1qV8caKQZ2gukgxF7U9gEa6T9Rmed_PHqpuSNK2j3d8Y/edit?usp=sharing)
-    - 커뮤니케이션
-       - [워크플로우](https://github.com/stove-smooth/sgs-smooth/wiki/%EC%9B%8C%ED%81%AC-%ED%94%8C%EB%A1%9C%EC%9A%B0)
-       - [갈등 관리](https://github.com/stove-smooth/sgs-smooth/wiki/%EA%B0%88%EB%93%B1-%EA%B4%80%EB%A6%AC)
-    - [위험](https://github.com/stove-smooth/sgs-smooth/wiki/%EC%9C%84%ED%97%98-%EC%9A%94%EC%9D%B8-(Risk))
-    - [프로젝트 품질](https://github.com/stove-smooth/sgs-smooth/wiki#project-logging)
-
-4. [경험](https://github.com/stove-smooth/sgs-smooth/wiki#project-logging)
+3. [프로젝트 관리&계획](#프로젝트-관리계획)
+    - [업무 분담](#1-업무분담)
+        - [프로젝트 목표, 업무 분담 관리 계획](#2-프로젝트-목표-업무-분담-관리-계획)
+        - [프로젝트 협업, 일정 관리](#3-프로젝트-협업-일정-관리)
+        - [위험 관리](#4-위험-관리)
+    - [일정](#2-일정)
+    - [커뮤니케이션](#커뮤니케이션)
+    - [프로젝트 품질](#project-logging)
 ----
 
 
@@ -204,6 +202,9 @@
   - 포그라운드 : 여러 서버(디스코드의 server, 확장된 Room 개념)에서의 실시간 메시징 이벤트 처리 
   - 네트워크 환경 : reconnection에 따른 socket 상태 처리
 <br><br>
+---
+<br><br>
+
 ## 프로젝트 관리&계획
 
 ### 1. 업무분담
@@ -282,20 +283,24 @@
 - Appdelegate 단에서 메시지 수신
 - 수신된 메시지별 server/channel 알림 
 
+<br><br>
+---
 
 ### 2. 프로젝트 목표, 업무 분담 관리 계획
 
-- 프로젝트 정기 회의를 통해 업무 분담을 바탕으로 한 각자의 1주일 간의 계획을 공유한다.
-- 정기 회의에서 결정된 업무 내용을 바탕으로 한 계획을 Github Issue에 작성한다.
-- 데일리 스크럼 회의 동안, 전일 계획한 업무가 잘 이루어졌는지와 오늘 해야 할 일을 공유한다. 변경 사항이 있다면 이때 공유한다.
-
+> 프로젝트 목표 달성을 위해, 정기/데일리 회의를 통해 각자 업무를 확인합니다.<br>본 프로젝트의 회의는 아래와 같이 진행됩니다.
 
 ```
-회의 진행
+1️⃣ 회의 종류
 - 정기 회의 (매주 1회)
 - 데일리 스크럼(매일 14:00)
 
-- 규칙
+2️⃣ 주요 회의 내용
+- 정기 회의) 1주일간의 업무 계획을 공유한다.
+    - 단, 예상 가능한 범위 내에서 이야기를 진행하며, 고민사항 등은 간단히 언급 정도만 한다.
+- 데일리 회의) 전날 업무에 대한 회고 + 금일 업무 계획을 공유한다.
+
+3️⃣ 규칙
   - 회의를 할 때마다 회의록을 작성하여 기록한다.
   - 정기 회의는 팀원의 요청이 있을 시 언제든지 가질 수 있다.
   - 정기 회의는 1시간을 넘기지 않는다.
