@@ -286,9 +286,9 @@
 - 데일리 스크럼 회의 동안, 전일 계획한 업무가 잘 이루어졌는지와 오늘 해야 할 일을 공유한다. 변경 사항이 있다면 이때 공유한다.
 
 ```
-회의
+회의 진행
 
-- 정기 회의 매주 1~2회(전체적인 프로젝트 흐름을 파악하며 아키텍처 또는 기능 부분에 대해서 회의하는 시간입니다.)
+- 정기 회의 (매주 1회)
 - 데일리 스크럼(매일 14:00)
 
 - 규칙
@@ -299,7 +299,27 @@
 
 ```
 
+### 3. 프로젝트 협업, 일정 관리
 
+# 협업 
+## 소스 코드 버전 관리
+- Github를 통해 프로젝트 소스코드를 관리한다.
+- 각 인원 별로 branch를 다르게 구성하여 develop branch로 push한다.
+- develop branch에서 main branch로는 조장이 확인하여 push한다.
+
+## 일정 관리, 협업 툴
+- [프로젝트 일정 관리 문서](https://docs.google.com/spreadsheets/d/1qV8caKQZ2gukgxF7U9gEa6T9Rmed_PHqpuSNK2j3d8Y/edit#gid=0)
+- Discord + Github Webhook
+- Google SpreadSheets
+- Github Wiki
+
+### 4. 위험 관리
+
+#### 4-1. 인적 위험 관리
+#### 4-2. 프로젝트 위험 관리
+
+
+----
 ### 2. 일정
 - [일정](https://docs.google.com/spreadsheets/d/1qV8caKQZ2gukgxF7U9gEa6T9Rmed_PHqpuSNK2j3d8Y/edit?usp=sharing)
 
