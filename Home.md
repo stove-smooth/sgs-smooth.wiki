@@ -104,15 +104,25 @@
 
 |현재|도착|
 |---|---|
-|단순하게 iOS 매커니즘을 이해하는 수준의 경험만 있다.<br>프로젝트의 특성을 바탕으로 효과적인 설계란 무엇일까에 대한 고민의 수준에서 멈춰있다.|MVVM 아키텍처를 기반으로 프로젝트를 설계하여 ViewController와 ViewModel 간의 의존성을 낮추겠습니다.|
-|비동기 및 이벤트 프로그래밍에 대한 관심은 있으나, 반응형 프로그래밍으로 개발해보지 않았다. |RxSwift를 이해하고, 상황에 맞는 비동기 코드를 작성하겠습니다.|
-
+|단순하게 iOS 매커니즘을 이해하는 수준의 경험만 있다.<br>프로젝트의 특성을 바탕으로 효과적인 설계란 무엇일까에 대한 고민의 수준에서 멈춰있다.|유지보수 하기 쉬운 설계에 대한 통찰력을 갖춘 상태|
+|비동기 및 이벤트 프로그래밍에 대한 관심은 있으나, 반응형 프로그래밍으로 개발해보지 않았다. |RxSwift를 이해하고, 상황에 맞는 비동기 코드를 작성한다.|
 
 ```
 💬 (도착) 상태가 되기 위한 관리 방안
 
-1. 프로토콜 지향 프로그래밍을 통해 다양한 상황에서 유연하게 대처할 수 있는 코드를 작성한다.
-2. 스토리보드 사용을 지양하여, 재사용 가능한 UI 개발한다.
+1. 유지보수 하기 쉬운 설계에 대한 통찰력을 갖춘 상태
+[설계 단]
+- 주요 기능 단위 개발 시 컴포넌트 다이어그램을 먼저 설계함으로서 적절한 설계인가에 대해 점검한다.
+
+[코드 단]
+- 프로토콜 지향 프로그래밍을 통해 다양한 상황에서 유연하게 대처할 수 있는 코드를 작성한다.
+- 스토리보드 사용을 지양하여, 재사용 가능한 UI 개발한다.
+
+
+2. RxSwift를 이해하고 상황에 맞는 비동기 코드를 작성한다.
+- 새로운 기능 단위의 개발을 시작하기 전에, 비동기 흐름에 대해 먼저 구상한다.
+
+
 ```
 
 <br><br>
@@ -185,14 +195,17 @@
   - 포그라운드 : 여러 서버(디스코드의 server, 확장된 Room 개념)에서의 실시간 메시징 이벤트 처리 
   - 네트워크 환경 : reconnection에 따른 socket 상태 처리
 <br><br>
-## 프로젝트 관리
-- [워크 플로우](https://github.com/stove-smooth/sgs-smooth/wiki/%EC%9B%8C%ED%81%AC-%ED%94%8C%EB%A1%9C%EC%9A%B0)
-- [갈등 관리](https://github.com/stove-smooth/sgs-smooth/wiki/%EA%B0%88%EB%93%B1-%EA%B4%80%EB%A6%AC)
+## 프로젝트 관리&계획
 
-<br><br>
-## 프로젝트 계획
-- [업무 분담](https://github.com/stove-smooth/sgs-smooth/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8#%EC%97%85%EB%AC%B4-%EB%B6%84%EB%8B%B4)
-- [개발 일정](https://docs.google.com/spreadsheets/d/1qV8caKQZ2gukgxF7U9gEa6T9Rmed_PHqpuSNK2j3d8Y/edit?usp=sharing)
-    - [API 리스트](https://github.com/stove-smooth/sgs-smooth/wiki/API-%EB%A6%AC%EC%8A%A4%ED%8A%B8)
+- [목표](https://github.com/stove-smooth/sgs-smooth/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8#%EC%97%85%EB%AC%B4-%EB%B6%84%EB%8B%B4)
+- [일정](https://docs.google.com/spreadsheets/d/1qV8caKQZ2gukgxF7U9gEa6T9Rmed_PHqpuSNK2j3d8Y/edit?usp=sharing)
+- 커뮤니케이션
+   - [워크플로우](https://github.com/stove-smooth/sgs-smooth/wiki/%EC%9B%8C%ED%81%AC-%ED%94%8C%EB%A1%9C%EC%9A%B0)
+   - [갈등 관리](https://github.com/stove-smooth/sgs-smooth/wiki/%EA%B0%88%EB%93%B1-%EA%B4%80%EB%A6%AC)
+- 위험
+- 프로젝트 품질 
+  - project logging 쪽 링크 확인하기 
 
+
+    
 
