@@ -352,7 +352,7 @@
 3️⃣ list-up
 - [김민지-Risk 요소](https://github.com/stove-smooth/sgs-smooth/wiki/%EC%9C%84%ED%97%98-%EC%9A%94%EC%9D%B8-(Risk))
 
-#### 4-2. 프로젝트 관리에 따른 위험
+#### 4-2. 프로젝트 관리에 따른 위험 관리 계획
 **a.** <br>
 1️⃣ 위험 요소 `Github의 다양한 기능을 사용하는데 있어서 미숙하여, 실제 업무와 프로젝트 관리툴(Github) 간의 차이가 있다.`
 
