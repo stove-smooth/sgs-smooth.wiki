@@ -207,7 +207,7 @@
 
 ### 박병찬(Backend)
 - 목표 : `MSA 구조를 이해하고 설계하기!`
-`msa 구조의 데이터 동기화 문제를 kafka message queue를 이용하여 해결`
+(`msa 구조의 데이터 동기화 문제를 kafka message queue를 이용하여 해결`)
 
 >API Gateway 서버
 - server routing
@@ -239,12 +239,12 @@
 
 
 ### 김민지(Frontend)
-- 목표 : `클린 코드를 작성하는 개발자가 되기!`
->UI/UX 설계, Websocket 연동, WebRTC 연동
+- 목표 : `클린 코드를 작성하는 개발자가 되기`
+>**UI/UX 설계, Websocket 연동, WebRTC 연동**
 - 상당한 양의 클라이언트 코드 속에서 css 선택자명, 변수명, 파일명, 함수명 일관되고 쉽게 이해할 수 있게 작성한다.
 - 파일의 목적에 맞게끔 적절히 기능을 나누고, 중복되는 코드는 쉽게 재사용할 수 있게끔 분리하여 작성한다.
 
->UI/UX 설계
+>**UI/UX 설계**
 - [Figma](https://www.figma.com/file/YUbHYkQpNtoyjYbA1sJwBt/smooth?node-id=3%3A33906) 이용해서 기존 디스코드 웹 UI를 아카이빙한다.
 >Websocket 연동
 - Websocket을 통해 실시간 채팅을 연결한다.
@@ -252,7 +252,6 @@
 - websocket과 함께 연결하여 음성/영상 통화 기능의 개발한다.
 >사용자가 커스터마이징하는 서비스
 - 사용자가 서버를 생성하고 채널을 취향에 맞게 커스터마이징하는 디스코드를 구현하며 사용자 친화적인 웹을 개발한다.
-
 ### 김두리(iOS)
 - 목표 : `유지 보수하기 쉬운 코드를 작성하기!`
 
