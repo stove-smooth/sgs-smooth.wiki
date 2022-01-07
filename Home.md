@@ -13,14 +13,13 @@
 1. [개발 목표](#개발-목표)
     - [개인 목표](https://github.com/stove-smooth/sgs-smooth/wiki#1-%EA%B0%9C%EC%9D%B8-%EB%AA%A9%ED%91%9C)
     - [팀 목표](https://github.com/stove-smooth/sgs-smooth/wiki#2-%ED%8C%80-%EB%AA%A9%ED%91%9C)
-2. [Project](#프로젝트)
+2. [프로젝트](#프로젝트)
     - [주제 선정 동기](#주제-선정-동기)
     - [프로젝트 기대점](#프로젝트를-통해-얻을-수-있는-것)
-3. [Management](#프로젝트-관리)
+3. [프로젝트 관리&계획](#프로젝트-관리)
     - 관리 요소
-4. [Plan](#프로젝트-계획)
 
-5. [경험](https://github.com/stove-smooth/sgs-smooth/wiki#project-logging)
+4. [경험](https://github.com/stove-smooth/sgs-smooth/wiki#project-logging)
 ----
 
 
