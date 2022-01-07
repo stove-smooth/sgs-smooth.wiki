@@ -202,8 +202,9 @@
   - 네트워크 환경 : reconnection에 따른 socket 상태 처리
 <br><br>
 ## 프로젝트 관리&계획
-### 목표
-# 업무 분담
+
+### 업무분담
+
 ## 박병찬(Backend): MSA 구조를 이해하고 설계하기!
 ### msa 구조의 데이터 동기화 문제를 kafka message queue를 이용하여 해결
 #### API Gateway 서버
