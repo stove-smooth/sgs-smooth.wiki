@@ -160,7 +160,7 @@
 <br><br>
 ***
 
-## [프로젝트](https://github.com/stove-smooth/sgs-smooth/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8)
+## [프로젝트]
 ### 주제 : Discord Clone
 <img src="https://cdn1.epicgames.com/salesEvent/salesEvent/egs-discord-discord-s1-2560x1440-51474ee7abe3_2560x1440-e14a2b58e93768f0abc47dbf62a4ee86" width=30%>
 <br><br>
@@ -168,7 +168,7 @@
 > 본 문서를 시작하기 전에, [Discord](https://github.com/stove-smooth/sgs-smooth/wiki/What-is-Dicsord%3F) 서비스에 대해서 잠깐 읽어주세요.
 
 <br><br>
-### 주제 선정 동기
+### 1. 주제 선정 동기
 ```
 1. 조원 모두 다 평소에도 자주 사용하는 서비스로 애착이 깊으며, 이해도가 높다.
 
@@ -184,7 +184,7 @@
 
 <br><br>
 
-### 프로젝트를 통해 얻을 수 있는 것
+### 2. 프로젝트를 통해 얻을 수 있는 것
 **1. 대용량 서비스 설계**
 - 대용량 서비스 설계 및 구현을 경험하기 위해 다수의 사용자, 다양한 서비스들의 연관 관계 속에서 안정적으로 서비스되고 있는 애플리케이션들을 고려했다.
 - 대용량 서비스 설계 과정에서 벤치마킹 대상으로 삼을 수 있다.
