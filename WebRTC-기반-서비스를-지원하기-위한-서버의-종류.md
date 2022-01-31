@@ -41,6 +41,21 @@
 
 ![image](https://cdn.discordapp.com/attachments/917657762341740549/922763404425461800/unknown.png)
 
+```
+1. A가 MediaDevices.getUserMedia를 사용하여 로컬 미디어를 캡처한다.
+2. A는 RTCPeerConnection을 생성하고 다른 피어로 전송될 트랙에 새 미디어 트랙을 추가하는 RTCPeerConnection.addTrack()을 호출한다.
+3. A는 offer 생성을 위한 RTCPeerConnection.createOffer()를 호출한다.
+4. A는 RTCPeerConnection.setLocalDescription()를 호출하여 본인의 local description으로 offer를 저장한다.
+5. setLocalDescription()후에, STUN server에게 ice 후보자 생성을 요청한다.
+6. A는 시그널링 서버를 사용하여 B에게 offer를 전송한다.
+7. B는 offer를 받고, 이것을 RTCPeerConnection.setRemoteDescription()을 호출해 remote description으로 기록한다.
+8. B는 로컬 미디어를 캡처하고 각 미디어 트랙을 RTCPeerConnection.addTrack()을 호출하여 피어 연결에 첨부한다.
+9. 그 후, B는 RTCPeerConnection.createAnswer()를 호출하여 Answer를 만든다.
+10. B는 RTCPeerConnection.setLocalDescription()를 호출하여 본인의 local description으로 Answer를 저장한다. 이제 B는 양쪽의 구성을 알게된다.
+11. B는 시그널링 서버를 통해 A에게 Answer를 보낸다.
+12. A는 Answer를 받는다.
+13. A는 RTCPeerConnection.setRemoteDescription()를 호출해 remote description으로 기록한다. 이제 두 Peer 모두 구성을 알고 있고, 시작된다.
+```
 ![image](https://user-images.githubusercontent.com/59307414/147189741-e8ffd26e-0b65-4ab5-afdf-d3e188f42dff.png)
 - 시그널링 서버는 세션을 설정하기 위해 메세지를 전달
 - 크게 4가지 프로토콜이 주로 사용된다.
