@@ -11,7 +11,7 @@
 > 책이 절판돼서 도서관까지 가서 빌렸다...!
 <img src="https://user-images.githubusercontent.com/66015002/155540301-a753e4a8-4991-4d2d-b120-acab2a55874a.jpg"  width="500" height="500"/>
 
-- 읽고 정리 한 내용들
+### 읽고 정리 한 내용들
 
 [1. 도메인 모델 시작](https://velog.io/@qkrqudcks7/ddd-start-1.-%EB%8F%84%EB%A9%94%EC%9D%B8-%EB%AA%A8%EB%8D%B8-%EC%8B%9C%EC%9E%91)
 
