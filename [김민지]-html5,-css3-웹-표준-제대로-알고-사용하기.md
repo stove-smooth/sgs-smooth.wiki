@@ -231,7 +231,7 @@ checked : 라디오 버튼의 항목들을 기본으로 선택한 값을 주고 
   <input type="image" id="button" src="images/login.png" alt="login">
 </form>
 ```
-⭐ html5 추가
+⭐ **html5 도입**
 
 **달력을 이용한 날짜 입력**
 |`date`|`month`|`week`|
@@ -277,11 +277,9 @@ step : 허용된 범위 내의 숫자 간격
 ```
 ![image](https://user-images.githubusercontent.com/38098157/157646815-782a407e-f7a1-404b-a00b-7ed13d317cf2.png)
 
+📗  **여러 항목의 표현**
 
-
-### 📋 여러 데이터 나열해 보여주기
-
-📙 **select태그**
+▪️  **select태그**
 
 |`<select>`|`<optgroup>`|`<option>`|
 - 여러 옵션 중에서 선택 - 드롭다운 목록
@@ -299,25 +297,25 @@ step : 허용된 범위 내의 숫자 간격
   </optgroup>
 </select>
 ```
-- <select>의 속성
+- select태그의 속성
 
 |`size`|`multiple`|
 |---|---|
 |- 화면에 표시될 드롭다운 메뉴의 항목 개수 지정(크롬은 +1만큼표시됨) |- 브라우저 화면에 여러개의 옵션이 함께 표시되며 ctrl키를 누른 상태로 여러 드롭다운 항목 선택 가능 |
 
-- <option>의 속성
+- option태그의 속성
 
 |`value`|`selected`|
 |---|---|
 |- 옵션 선택시 서버로 넘길 값 지정 |- 기본으로 화면에 표시되는 옵션 지정 |
 
-📙 **datalist태그(+input)**
+▪️  **datalist태그(+input)**
 
 |`<datalist>`|`<option>`|
 - 데이터 목록에 제시한 값 중에 선택하면 그 값이 자동으로 텍스트 필드에 입력됨
 - 데이터 목록에 id를 이용해 이름을 붙이고 input 태그의 list 속성에 데이터 목록 id를 지정
 
-- <option>의 속성
+- option태그의 속성
 
 |`value`|`label`|
 |---|---|
@@ -330,13 +328,34 @@ step : 허용된 범위 내의 숫자 간격
   <option value="voca" label="어휘">....</option>
 </datalist>
 ```
-📙 **textarea**
+▪️  **textarea**
 
 - 여러 줄의 텍스트 입력
 - 게시판의 게시물 입력 창, 회원 가입 양식의 약관(readonly) 등
 
-- <textarea>태그의 속성
+- textarea태그의 속성
 
 |`name`|`cols`|`rows`|
 |---|---|---|
 |- 다른 폼 요소와 구분하기 위한 텍스트 영역의 이름 |- 텍스트 영역의 가로 너비를 문자 단위로 지정 |- 텍스트 영역의 세로 길이를 줄 단위로 지정 그 이상으로 많아지면 스크롤 생김 |
+
+
+📗 **기타 다양한 form 요소들**
+
+▪️ **button**
+
+- html5 등장
+- css를 이용해 꾸미기 쉽다.
+
+
+|`submit`|`reset`|`button`|
+|---|---|---|
+|- 폼을 서버로 전송 |- 사용자 입력 내용 전부 삭제 |- 버튼 형태만 유지. 자체 기능 없음|
+
+⭐ **html5 도입**
+
+|`<output>`|`<progress>`|
+|---|---|
+|- 계산 결과를 브라우저에 표시 |- 작업 진행 상태를 브라우저에 표시 |
+|- 브라우저 화면에 다르게 표시되진 않으나 브라우저가 명확한 인식 가능 |- 값에는 특별한 단위가 없고 단위를 표시하지도 않음 |
+
