@@ -177,18 +177,16 @@ a태그의 href 속성을 통해 원하는 위치로 이동가능
 📗 **input**
 
 - type 속성
-```
-주의) search는 pc용 브라우저에선 아직 완벽하게 모두 지원은 안된다. 모바일 브라우저는 가능
-추가로 아직은 일부 브라우저에서만 지원하는 number, range가 존재
-```
 
 |`hidden`|`password`|`text`|
 |---|---|---|
 |- 화면 상의 폼에는 보이지 않음|- 비밀번호 입력란|- 한 줄짜리 텍스트 입력 필드|
 |- 폼을 서버로 전송할 때 서버로 함께 전송되는 요소|- 사용자가 입력하는 내용이 *로 표시|- 주로 아이디나 이름, 주소 등 텍스트 입력|
 
-- type 속성의 text 필드와 password 필드
+
 ```
+- type 속성의 text 필드와 password 필드
+
 name : 텍스트 필드를 구별할 수 있도록 이름을 붙임
 size : 텍스트 필드에서 볼 수 있는 길이
 value(text필드만 존재) : 텍스트 필드에 표시될 내용
@@ -198,6 +196,11 @@ maxlength : 텍스트 필드에 입력할 수 있는 최대 문자 개수
 |---|---|---|---|
 |- 검색 필드|- 웹 주소 필드|- 메일 주소 입력 필드|- 전화번호 입력 필드|
 |- 검색 창에 x표시가 되어 검색어 삭제가 쉬움|-http://로 시작하는 사이트 주소 입력 |- 메일 주소 형식 자동 체크|- 사용자 입력 체크 X|
+
+```
+주의) type 속성인 search는 pc용 브라우저에선 아직 완벽하게 모두 지원은 안된다. 모바일 브라우저는 가능
+추가로 아직은 일부 브라우저에서만 지원하는 number, range가 존재
+```
 
 |`radio`|`checkbox`|`color`|
 |---|---|---|
@@ -213,6 +216,7 @@ checked : 라디오 버튼의 항목들을 기본으로 선택한 값을 주고 
 |- 사용자 입력 내용을 서버로 전송 |- 사용자 입력 내용 전부 삭제 |- submit 버튼 대신 이미지 삽입|
 
 ```
+예1)
 <form action="register.php" method="post">
   <label>메일주소<input type="text"></label>
   <input type="submit" value="제출">
@@ -220,6 +224,7 @@ checked : 라디오 버튼의 항목들을 기본으로 선택한 값을 주고 
 </form>
 ```
 ```
+예2)
 <form >
   <label>아이디<input type="text" size="15"></label>
   <label>비밀번호<input type="password" size="15"></label>
@@ -236,12 +241,102 @@ checked : 라디오 버튼의 항목들을 기본으로 선택한 값을 주고 
 ```
 주의 : 크롬에서만 완벽하게 지원, ms엣지는 인풋으로, 나머지는 지원X
 ```
+```
+- type이 date,datetime,datetime-local,month,week,time,range,number일 경우 사용
 
+min,max: 해당 필드의 최솟값, 최대값
+step : 허용된 범위 내의 숫자 간격
+```
 **시간 입력**
 |`time`|`datetime-local`|
 |---|---|
 |- 시간 입력 (ex 오전 9시) |- 날짜+시간입력 (ex 2016-02-20 오전 9시) |
 
+|`autofocus`|`placeholder`|
+|---|---|
+|- 페이지를 불러오자마자 원하는 폼 요소에 마우스 커서 표시 |- 입력란에 표시하는 힌트로, 필드를 클릭하면 사라짐 |
+
+|`readonly`|`required`|
+|---|---|
+|- 내용을 보기만 하고 입력하지 못하게 함 |- 필수 필드 체크 |
+|- readonly="readonly"/readonl="true"로 표시 |- required / required="required"로 표시|
+|- readonly="readonly"/readonl="true"로 표시 |- 필수 필드는 브라우저에서 직접 체크하기 때문에 오류 메시지 내용은 브라우저마다 다르게 나옴|
+```
+예1)
+<label class="req" for="name">이름</label>
+<input type="text" id="name" autofocus required>
+
+<label class="req" for="id">학번</label>
+<input type="text" id="id" placeholder="하이픈없이입력">
+```
+```
+예2)
+<label class="req" for="subject">영어회화</label>
+<input type="text" id="subject" value="오전 9:00~11:00" readonly>
+
+```
+![image](https://user-images.githubusercontent.com/38098157/157646815-782a407e-f7a1-404b-a00b-7ed13d317cf2.png)
 
 
 
+### 📋 여러 데이터 나열해 보여주기
+
+📙 **select태그**
+
+|`<select>`|`<optgroup>`|`<option>`|
+- 여러 옵션 중에서 선택 - 드롭다운 목록
+- 공간을 최소한으로 사용하면서 여러 옵션 표시 가능
+
+```
+<select id="class">
+  <optgroup label="공과대학">
+    <option value="archi">건축공학과</option>
+    <option value="mechanic">기계공학과</option>
+  </optgroup>
+  <optgroup label="인문대학">
+    <option value="history">사학과</option>
+    <option value="philo">철학</option>
+  </optgroup>
+</select>
+```
+- <select>의 속성
+
+|`size`|`multiple`|
+|---|---|
+|- 화면에 표시될 드롭다운 메뉴의 항목 개수 지정(크롬은 +1만큼표시됨) |- 브라우저 화면에 여러개의 옵션이 함께 표시되며 ctrl키를 누른 상태로 여러 드롭다운 항목 선택 가능 |
+
+- <option>의 속성
+
+|`value`|`selected`|
+|---|---|
+|- 옵션 선택시 서버로 넘길 값 지정 |- 기본으로 화면에 표시되는 옵션 지정 |
+
+📙 **datalist태그(+input)**
+
+|`<datalist>`|`<option>`|
+- 데이터 목록에 제시한 값 중에 선택하면 그 값이 자동으로 텍스트 필드에 입력됨
+- 데이터 목록에 id를 이용해 이름을 붙이고 input 태그의 list 속성에 데이터 목록 id를 지정
+
+- <option>의 속성
+
+|`value`|`label`|
+|---|---|
+|- 옵션 선택시 서버로 넘길 값 지정 |- 사용자를 위해 브라우저에 표시할 레이블. |
+
+```
+<input type="text" list="데이터 목록 id">
+<datalist id="데이터 목록 id">
+  <option value="grammar" label="문법"></option>
+  <option value="voca" label="어휘">....</option>
+</datalist>
+```
+📙 **textarea**
+
+- 여러 줄의 텍스트 입력
+- 게시판의 게시물 입력 창, 회원 가입 양식의 약관(readonly) 등
+
+- <textarea>태그의 속성
+
+|`name`|`cols`|`rows`|
+|---|---|---|
+|- 다른 폼 요소와 구분하기 위한 텍스트 영역의 이름 |- 텍스트 영역의 가로 너비를 문자 단위로 지정 |- 텍스트 영역의 세로 길이를 줄 단위로 지정 그 이상으로 많아지면 스크롤 생김 |
